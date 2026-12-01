@@ -1897,8 +1897,8 @@
       "status": "Checked",
       "ratesFound": [
         4.2,
-        4.25,
-        4.35
+        4,
+        3.8
       ],
       "mortgageRows": [],
       "gicRows": [
@@ -1909,16 +1909,16 @@
           "rate": 4.2
         },
         {
-          "provider": "EQ Bank",
-          "term": "5 year",
+          "provider": "Haventree Bank",
+          "term": "1 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.25
+          "rate": 4
         },
         {
-          "provider": "Achieva Financial",
-          "term": "5 year",
+          "provider": "Oaken Financial",
+          "term": "1 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.35
+          "rate": 3.8
         }
       ],
       "benchmarkRate": null,
@@ -1941,8 +1941,7 @@
         4.35,
         4.35,
         4.2,
-        4.25,
-        4.35
+        4
       ],
       "mortgageRows": [],
       "gicRows": [
@@ -2001,16 +2000,10 @@
           "rate": 4.2
         },
         {
-          "provider": "EQ Bank",
-          "term": "5 year",
+          "provider": "Haventree Bank",
+          "term": "1 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.25
-        },
-        {
-          "provider": "Achieva Financial",
-          "term": "5 year",
-          "gicRedeemability": "Non-redeemable",
-          "rate": 4.35
+          "rate": 4
         }
       ],
       "benchmarkRate": null,
@@ -2025,6 +2018,7 @@
       "status": "Checked",
       "ratesFound": [
         3,
+        4.5,
         5,
         10.67
       ],
