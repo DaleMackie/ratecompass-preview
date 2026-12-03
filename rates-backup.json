@@ -1795,7 +1795,7 @@
       "lastChecked": "2026-12-03",
       "status": "Checked",
       "ratesFound": [
-        3.65,
+        3.7,
         3.79,
         3.85,
         3.85,
@@ -1816,7 +1816,7 @@
       "mortgageRows": [
         {
           "provider": "Canadian Lender",
-          "rate": 3.65
+          "rate": 3.7
         },
         {
           "provider": "Meridian Credit Union",
@@ -2334,19 +2334,6 @@
       "note": "Public marketplace special signal. Verify minimum deposit, registered-account eligibility, deposit-insurance coverage, cashability, and availability before relying on it."
     },
     {
-      "product": "Mortgage",
-      "term": "5 year variable",
-      "provider": "Canadian Lender",
-      "rate": 3.65,
-      "benchmarkRate": 3.85,
-      "advantageBps": 20,
-      "source": "Ratehub 5-year variable mortgage rates",
-      "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/5-year/variable",
-      "lastChecked": "2026-12-03",
-      "status": "Special opportunity",
-      "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
-    },
-    {
       "product": "GIC",
       "term": "3 year",
       "gicRedeemability": "Non-redeemable",
@@ -2369,6 +2356,19 @@
       "advantageBps": 15,
       "source": "Ratehub 2-year fixed mortgage rates",
       "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/2-year/fixed",
+      "lastChecked": "2026-12-03",
+      "status": "Special opportunity",
+      "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
+    },
+    {
+      "product": "Mortgage",
+      "term": "5 year variable",
+      "provider": "Canadian Lender",
+      "rate": 3.7,
+      "benchmarkRate": 3.85,
+      "advantageBps": 15,
+      "source": "Ratehub 5-year variable mortgage rates",
+      "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/5-year/variable",
       "lastChecked": "2026-12-03",
       "status": "Special opportunity",
       "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
