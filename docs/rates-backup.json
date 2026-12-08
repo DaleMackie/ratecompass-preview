@@ -809,9 +809,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "RBC",
-      "productName": "Prime -0.62%",
+      "productName": "Prime -0.87%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.62,
+      "spreadOverPrime": -0.87,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -820,9 +820,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "TD",
-      "productName": "Prime -0.57%",
+      "productName": "Prime -0.82%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.57,
+      "spreadOverPrime": -0.82,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -831,9 +831,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "BMO",
-      "productName": "Prime -0.67%",
+      "productName": "Prime -0.92%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.67,
+      "spreadOverPrime": -0.92,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -842,9 +842,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "CIBC",
-      "productName": "Prime -0.63%",
+      "productName": "Prime -0.88%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.63,
+      "spreadOverPrime": -0.88,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -853,9 +853,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Scotiabank",
-      "productName": "Prime -0.59%",
+      "productName": "Prime -0.84%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.59,
+      "spreadOverPrime": -0.84,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -864,9 +864,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "National Bank",
-      "productName": "Prime -0.64%",
+      "productName": "Prime -0.89%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.64,
+      "spreadOverPrime": -0.89,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -875,9 +875,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Desjardins",
-      "productName": "Prime -0.65%",
+      "productName": "Prime -0.90%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.65,
+      "spreadOverPrime": -0.9,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -886,9 +886,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "First National",
-      "productName": "Prime -0.68%",
+      "productName": "Prime -0.93%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.68,
+      "spreadOverPrime": -0.93,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -897,9 +897,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "MCAP",
-      "productName": "Prime -0.70%",
+      "productName": "Prime -0.95%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.7,
+      "spreadOverPrime": -0.95,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -908,9 +908,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Tangerine",
-      "productName": "Prime -0.66%",
+      "productName": "Prime -0.91%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.66,
+      "spreadOverPrime": -0.91,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-08"
@@ -1599,7 +1599,7 @@
       "lastChecked": "2026-12-08",
       "status": "Checked",
       "ratesFound": [
-        4.34,
+        4.49,
         4.49,
         4.54,
         4.59,
@@ -1617,11 +1617,11 @@
       ],
       "mortgageRows": [
         {
-          "provider": "Canadian Lender",
-          "rate": 4.34
+          "provider": "Meridian Credit Union",
+          "rate": 4.49
         },
         {
-          "provider": "Meridian Credit Union",
+          "provider": "Canadian Lender",
           "rate": 4.49
         },
         {
@@ -1692,7 +1692,7 @@
       "lastChecked": "2026-12-08",
       "status": "Checked",
       "ratesFound": [
-        4.34,
+        4.39,
         4.69,
         4.69,
         4.69,
@@ -1713,7 +1713,7 @@
       "mortgageRows": [
         {
           "provider": "Canadian Lender",
-          "rate": 4.34
+          "rate": 4.39
         },
         {
           "provider": "Meridian Credit Union",
@@ -2202,7 +2202,7 @@
       "lastChecked": "2026-12-08",
       "status": "Reachable",
       "ratesFound": [
-        4.45,
+        4.7,
         5.49,
         6.05,
         6.19,
@@ -2211,7 +2211,7 @@
         2.75
       ],
       "officialRates": {
-        "prime": 4.45,
+        "prime": 4.7,
         "mortgageOneYear": 5.49,
         "mortgageThreeYear": 6.05,
         "mortgageFiveYear": 6.19,
@@ -2299,9 +2299,9 @@
       "product": "Mortgage",
       "term": "5 year",
       "provider": "Canadian Lender",
-      "rate": 4.34,
+      "rate": 4.39,
       "benchmarkRate": 4.69,
-      "advantageBps": 35,
+      "advantageBps": 30,
       "source": "Ratehub 5-year fixed mortgage rates",
       "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/5-year/fixed",
       "lastChecked": "2026-12-08",
@@ -2321,19 +2321,6 @@
       "lastChecked": "2026-12-08",
       "status": "Special opportunity",
       "note": "Public marketplace special signal. Verify minimum deposit, registered-account eligibility, deposit-insurance coverage, cashability, and availability before relying on it."
-    },
-    {
-      "product": "Mortgage",
-      "term": "3 year",
-      "provider": "Canadian Lender",
-      "rate": 4.34,
-      "benchmarkRate": 4.56,
-      "advantageBps": 22,
-      "source": "Ratehub 3-year fixed mortgage rates",
-      "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/3-year/fixed",
-      "lastChecked": "2026-12-08",
-      "status": "Special opportunity",
-      "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
     },
     {
       "product": "Mortgage",
