@@ -1809,9 +1809,9 @@
         4.62,
         4.95,
         4,
-        4.1,
-        4.2,
-        4.3
+        4.35,
+        4.45,
+        4.55
       ],
       "mortgageRows": [
         {
@@ -1872,15 +1872,15 @@
         },
         {
           "provider": "RBC Royal Bank",
-          "rate": 4.1
+          "rate": 4.35
         },
         {
           "provider": "Tangerine",
-          "rate": 4.2
+          "rate": 4.45
         },
         {
           "provider": "CIBC",
-          "rate": 4.3
+          "rate": 4.55
         }
       ],
       "gicRows": [],
