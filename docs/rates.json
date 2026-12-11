@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-11",
   "sourceSummary": "RateCompass hosted marketplace benchmark and consumer comparison feed. Mortgage benchmarks are updated from public comparison-table rates where available. GIC benchmarks use the upper-middle public marketplace range where available. Official bank and Bank of Canada posted-rate pages are checked separately as validation references because posted bank rates can be higher for mortgages and lower for deposits than marketplace or negotiated rates.",
   "benchmarks": [
     {
@@ -9,7 +9,7 @@
       "rate": 5.14,
       "source": "Ratehub.ca marketplace comparison table",
       "sourceDetail": "Median of the leading visible comparison-table rates from Ratehub 1-year fixed mortgage rates. Bank posted-rate pages are checked separately as a high-side guardrail.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": true,
       "appliesLocalAdjustments": true,
@@ -18,10 +18,10 @@
     {
       "product": "Mortgage",
       "term": "2 year",
-      "rate": 4.54,
+      "rate": 4.56,
       "source": "Ratehub.ca marketplace comparison table",
       "sourceDetail": "Median of the leading visible comparison-table rates from Ratehub 2-year fixed mortgage rates. Bank posted-rate pages are checked separately as a high-side guardrail.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": true,
       "appliesLocalAdjustments": true,
@@ -33,7 +33,7 @@
       "rate": 4.56,
       "source": "Ratehub.ca marketplace comparison table",
       "sourceDetail": "Median of the leading visible comparison-table rates from Ratehub 3-year fixed mortgage rates. Bank posted-rate pages are checked separately as a high-side guardrail.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": true,
       "appliesLocalAdjustments": true,
@@ -45,7 +45,7 @@
       "rate": 4.69,
       "source": "Ratehub.ca marketplace comparison table",
       "sourceDetail": "Median of the leading visible comparison-table rates from Ratehub 5-year fixed mortgage rates. Bank posted-rate pages are checked separately as a high-side guardrail.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": true,
       "appliesLocalAdjustments": true,
@@ -57,7 +57,7 @@
       "rate": 4.07,
       "source": "Ratehub.ca marketplace comparison table",
       "sourceDetail": "Median of the leading visible comparison-table rates from Ratehub 5-year variable mortgage rates. Bank posted-rate pages are checked separately as a high-side guardrail.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": true,
       "appliesLocalAdjustments": true,
@@ -67,10 +67,10 @@
       "product": "GIC",
       "term": "1 year",
       "gicRedeemability": "Non-redeemable",
-      "rate": 4,
+      "rate": 4.05,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Upper-middle public marketplace GIC rate range. Bank of Canada posted GIC data is checked separately as a low-side floor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Updated from the current public GIC comparison table. This is comparison context, not a verified institution offer."
@@ -78,23 +78,23 @@
     {
       "product": "GIC",
       "term": "2 year",
-      "gicRedeemability": "Non-redeemable",
-      "rate": 4.2,
-      "source": "Ratehub.ca GIC marketplace comparison table",
-      "sourceDetail": "Upper-middle public marketplace GIC rate range. Bank of Canada posted GIC data is checked separately as a low-side floor.",
-      "lastChecked": "Last checked: 2026-12-10",
-      "status": "Marketplace",
-      "lowerIsBetter": false,
-      "reviewNote": "Updated from the current public GIC comparison table. This is comparison context, not a verified institution offer."
-    },
-    {
-      "product": "GIC",
-      "term": "3 year",
       "gicRedeemability": "Non-redeemable",
       "rate": 4.25,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Upper-middle public marketplace GIC rate range. Bank of Canada posted GIC data is checked separately as a low-side floor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
+      "status": "Marketplace",
+      "lowerIsBetter": false,
+      "reviewNote": "Updated from the current public GIC comparison table. This is comparison context, not a verified institution offer."
+    },
+    {
+      "product": "GIC",
+      "term": "3 year",
+      "gicRedeemability": "Non-redeemable",
+      "rate": 4.3,
+      "source": "Ratehub.ca GIC marketplace comparison table",
+      "sourceDetail": "Upper-middle public marketplace GIC rate range. Bank of Canada posted GIC data is checked separately as a low-side floor.",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Updated from the current public GIC comparison table. This is comparison context, not a verified institution offer."
@@ -103,10 +103,10 @@
       "product": "GIC",
       "term": "5 year",
       "gicRedeemability": "Non-redeemable",
-      "rate": 4.35,
+      "rate": 4.4,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Upper-middle public marketplace GIC rate range. Bank of Canada posted GIC data is checked separately as a low-side floor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Updated from the current public GIC comparison table. This is comparison context, not a verified institution offer."
@@ -115,10 +115,10 @@
       "product": "GIC",
       "term": "1 year",
       "gicRedeemability": "Redeemable",
-      "rate": 3.5,
+      "rate": 3.55,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Estimated redeemable GIC benchmark using a 0.50 percentage-point flexibility discount from the current non-redeemable marketplace anchor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Adjusted from current non-redeemable marketplace GIC rates because redeemable products usually pay less for added flexibility."
@@ -127,10 +127,10 @@
       "product": "GIC",
       "term": "2 year",
       "gicRedeemability": "Redeemable",
-      "rate": 3.7,
+      "rate": 3.75,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Estimated redeemable GIC benchmark using a 0.50 percentage-point flexibility discount from the current non-redeemable marketplace anchor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Adjusted from current non-redeemable marketplace GIC rates because redeemable products usually pay less for added flexibility."
@@ -139,10 +139,10 @@
       "product": "GIC",
       "term": "3 year",
       "gicRedeemability": "Redeemable",
-      "rate": 3.75,
+      "rate": 3.8,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Estimated redeemable GIC benchmark using a 0.50 percentage-point flexibility discount from the current non-redeemable marketplace anchor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Adjusted from current non-redeemable marketplace GIC rates because redeemable products usually pay less for added flexibility."
@@ -151,10 +151,10 @@
       "product": "GIC",
       "term": "5 year",
       "gicRedeemability": "Redeemable",
-      "rate": 3.85,
+      "rate": 3.9,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Estimated redeemable GIC benchmark using a 0.50 percentage-point flexibility discount from the current non-redeemable marketplace anchor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Adjusted from current non-redeemable marketplace GIC rates because redeemable products usually pay less for added flexibility."
@@ -163,10 +163,10 @@
       "product": "GIC",
       "term": "1 year",
       "gicRedeemability": "Cashable",
-      "rate": 3.25,
+      "rate": 3.3,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Estimated cashable GIC benchmark using a 0.75 percentage-point liquidity discount from the current non-redeemable marketplace anchor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Adjusted from current non-redeemable marketplace GIC rates because cashable products usually pay less for added liquidity."
@@ -175,10 +175,10 @@
       "product": "GIC",
       "term": "2 year",
       "gicRedeemability": "Cashable",
-      "rate": 3.45,
+      "rate": 3.5,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Estimated cashable GIC benchmark using a 0.75 percentage-point liquidity discount from the current non-redeemable marketplace anchor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Adjusted from current non-redeemable marketplace GIC rates because cashable products usually pay less for added liquidity."
@@ -187,10 +187,10 @@
       "product": "GIC",
       "term": "3 year",
       "gicRedeemability": "Cashable",
-      "rate": 3.5,
+      "rate": 3.55,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Estimated cashable GIC benchmark using a 0.75 percentage-point liquidity discount from the current non-redeemable marketplace anchor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Adjusted from current non-redeemable marketplace GIC rates because cashable products usually pay less for added liquidity."
@@ -199,10 +199,10 @@
       "product": "GIC",
       "term": "5 year",
       "gicRedeemability": "Cashable",
-      "rate": 3.6,
+      "rate": 3.65,
       "source": "Ratehub.ca GIC marketplace comparison table",
       "sourceDetail": "Estimated cashable GIC benchmark using a 0.75 percentage-point liquidity discount from the current non-redeemable marketplace anchor.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Adjusted from current non-redeemable marketplace GIC rates because cashable products usually pay less for added liquidity."
@@ -213,7 +213,7 @@
       "rate": 1.75,
       "source": "RateCompass hosted marketplace benchmark feed",
       "sourceDetail": "Weighted Canadian standard savings benchmark.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Reviewed against the current public marketplace source checks. This is comparison context, not a verified lender offer."
@@ -224,7 +224,7 @@
       "rate": 2.96,
       "source": "RateCompass hosted marketplace benchmark feed",
       "sourceDetail": "Weighted Canadian high-interest savings benchmark.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": false,
       "reviewNote": "Reviewed against the current public marketplace source checks. This is comparison context, not a verified lender offer."
@@ -236,7 +236,7 @@
       "benchmarkLabel": "Prime +0.50%",
       "source": "RateCompass hosted marketplace benchmark feed",
       "sourceDetail": "Weighted secured LOC/HELOC benchmark expressed as a spread over prime.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": true,
       "reviewNote": "Reviewed against the current public marketplace source checks. This is comparison context, not a verified lender offer."
@@ -248,7 +248,7 @@
       "benchmarkLabel": "Prime +2.00%",
       "source": "RateCompass hosted marketplace benchmark feed",
       "sourceDetail": "Weighted unsecured line-of-credit benchmark expressed as a spread over prime.",
-      "lastChecked": "Last checked: 2026-12-10",
+      "lastChecked": "Last checked: 2026-12-11",
       "status": "Marketplace",
       "lowerIsBetter": true,
       "reviewNote": "Reviewed against the current public marketplace source checks. This is comparison context, not a verified lender offer."
@@ -264,7 +264,7 @@
       "rate": 5.14,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -275,7 +275,7 @@
       "rate": 5.19,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -286,7 +286,7 @@
       "rate": 5.09,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -297,7 +297,7 @@
       "rate": 5.13,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -308,7 +308,7 @@
       "rate": 5.16,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -319,7 +319,7 @@
       "rate": 5.11,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -330,7 +330,7 @@
       "rate": 5.12,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -341,7 +341,7 @@
       "rate": 5.06,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -352,7 +352,7 @@
       "rate": 5.04,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -363,7 +363,7 @@
       "rate": 5.1,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -371,10 +371,10 @@
       "institution": "RBC",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.54,
+      "rate": 4.56,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -382,10 +382,10 @@
       "institution": "TD",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.59,
+      "rate": 4.61,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -393,10 +393,10 @@
       "institution": "BMO",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.49,
+      "rate": 4.51,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -404,10 +404,10 @@
       "institution": "CIBC",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.53,
+      "rate": 4.55,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -415,10 +415,10 @@
       "institution": "Scotiabank",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.56,
+      "rate": 4.58,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -426,10 +426,10 @@
       "institution": "National Bank",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.51,
+      "rate": 4.53,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -437,10 +437,10 @@
       "institution": "Desjardins",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.52,
+      "rate": 4.54,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -448,10 +448,10 @@
       "institution": "First National",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.47,
+      "rate": 4.49,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -459,10 +459,10 @@
       "institution": "MCAP",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.45,
+      "rate": 4.47,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -470,10 +470,10 @@
       "institution": "Tangerine",
       "productName": "2-year fixed",
       "note": "Marketplace",
-      "rate": 4.5,
+      "rate": 4.52,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -484,7 +484,7 @@
       "rate": 4.56,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -495,7 +495,7 @@
       "rate": 4.61,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -506,7 +506,7 @@
       "rate": 4.51,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -517,7 +517,7 @@
       "rate": 4.55,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -528,7 +528,7 @@
       "rate": 4.58,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -539,7 +539,7 @@
       "rate": 4.53,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -550,7 +550,7 @@
       "rate": 4.54,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -561,7 +561,7 @@
       "rate": 4.49,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -572,7 +572,7 @@
       "rate": 4.47,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -583,7 +583,7 @@
       "rate": 4.52,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -594,7 +594,7 @@
       "rate": 4.49,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -605,7 +605,7 @@
       "rate": 4.54,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -616,7 +616,7 @@
       "rate": 4.44,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -627,7 +627,7 @@
       "rate": 4.48,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -638,7 +638,7 @@
       "rate": 4.51,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -649,7 +649,7 @@
       "rate": 4.46,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -660,7 +660,7 @@
       "rate": 4.47,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -671,7 +671,7 @@
       "rate": 4.42,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -682,7 +682,7 @@
       "rate": 4.4,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -693,7 +693,7 @@
       "rate": 4.45,
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -704,7 +704,7 @@
       "rate": 4.69,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -715,7 +715,7 @@
       "rate": 4.74,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -726,7 +726,7 @@
       "rate": 4.65,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -737,7 +737,7 @@
       "rate": 4.68,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -748,7 +748,7 @@
       "rate": 4.72,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -759,7 +759,7 @@
       "rate": 4.67,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -770,7 +770,7 @@
       "rate": 4.66,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -781,7 +781,7 @@
       "rate": 4.62,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -792,7 +792,7 @@
       "rate": 4.6,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
@@ -803,117 +803,117 @@
       "rate": 4.64,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "RBC",
-      "productName": "Prime -0.38%",
+      "productName": "Prime -0.63%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.38,
+      "spreadOverPrime": -0.63,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "TD",
-      "productName": "Prime -0.33%",
+      "productName": "Prime -0.58%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.33,
+      "spreadOverPrime": -0.58,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "BMO",
-      "productName": "Prime -0.43%",
+      "productName": "Prime -0.68%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.43,
+      "spreadOverPrime": -0.68,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "CIBC",
-      "productName": "Prime -0.39%",
+      "productName": "Prime -0.64%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.39,
+      "spreadOverPrime": -0.64,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Scotiabank",
-      "productName": "Prime -0.35%",
+      "productName": "Prime -0.60%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.35,
+      "spreadOverPrime": -0.6,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "National Bank",
-      "productName": "Prime -0.40%",
+      "productName": "Prime -0.65%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.4,
+      "spreadOverPrime": -0.65,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Desjardins",
-      "productName": "Prime -0.41%",
+      "productName": "Prime -0.66%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.41,
+      "spreadOverPrime": -0.66,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "First National",
-      "productName": "Prime -0.44%",
+      "productName": "Prime -0.69%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.44,
+      "spreadOverPrime": -0.69,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "MCAP",
-      "productName": "Prime -0.46%",
+      "productName": "Prime -0.71%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.46,
+      "spreadOverPrime": -0.71,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Tangerine",
-      "productName": "Prime -0.42%",
+      "productName": "Prime -0.67%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.42,
+      "spreadOverPrime": -0.67,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -924,7 +924,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -935,7 +935,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -946,7 +946,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -957,7 +957,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -968,7 +968,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -979,7 +979,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -990,7 +990,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1001,7 +1001,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1012,7 +1012,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1023,7 +1023,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1034,7 +1034,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1045,7 +1045,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1056,7 +1056,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1067,7 +1067,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1078,7 +1078,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1089,7 +1089,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1100,7 +1100,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1111,7 +1111,7 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "Savings",
@@ -1122,282 +1122,282 @@
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "RateCompass hosted marketplace benchmark feed",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "EQ Bank",
       "productName": "1-year non-redeemable GIC",
-      "rate": 4.1,
+      "rate": 4.15,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "CIBC",
       "productName": "2-year non-redeemable GIC",
-      "rate": 4.25,
+      "rate": 4.3,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "TD",
       "productName": "5-year non-redeemable GIC",
-      "rate": 4.35,
+      "rate": 4.4,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "BMO",
       "productName": "3-year non-redeemable GIC",
-      "rate": 4.25,
+      "rate": 4.3,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "RBC",
       "productName": "1-year non-redeemable GIC",
-      "rate": 3.85,
+      "rate": 3.9,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "Scotiabank",
       "productName": "1-year non-redeemable GIC",
-      "rate": 3.95,
+      "rate": 4,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "Oaken Financial",
       "productName": "1-year non-redeemable GIC",
-      "rate": 4.15,
+      "rate": 4.2,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "Tangerine",
       "productName": "1-year non-redeemable GIC",
-      "rate": 4,
+      "rate": 4.05,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Non-redeemable",
       "institution": "Motive Financial",
       "productName": "1-year non-redeemable GIC",
-      "rate": 4.05,
+      "rate": 4.1,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Redeemable",
       "institution": "EQ Bank",
       "productName": "1-year redeemable GIC",
-      "rate": 3.6,
+      "rate": 3.65,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Redeemable",
       "institution": "CIBC",
       "productName": "2-year redeemable GIC",
-      "rate": 3.75,
+      "rate": 3.8,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Redeemable",
       "institution": "TD",
       "productName": "5-year redeemable GIC",
-      "rate": 3.85,
+      "rate": 3.9,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Redeemable",
       "institution": "BMO",
       "productName": "3-year redeemable GIC",
-      "rate": 3.75,
+      "rate": 3.8,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Redeemable",
       "institution": "RBC",
       "productName": "1-year redeemable GIC",
-      "rate": 3.35,
+      "rate": 3.4,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Redeemable",
       "institution": "Scotiabank",
       "productName": "1-year redeemable GIC",
-      "rate": 3.45,
+      "rate": 3.5,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Redeemable",
       "institution": "Tangerine",
       "productName": "1-year redeemable GIC",
-      "rate": 3.5,
+      "rate": 3.55,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Redeemable",
       "institution": "Meridian",
       "productName": "1-year redeemable GIC",
-      "rate": 3.4,
+      "rate": 3.45,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Cashable",
       "institution": "EQ Bank",
       "productName": "1-year cashable GIC",
-      "rate": 3.35,
+      "rate": 3.4,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Cashable",
       "institution": "CIBC",
       "productName": "2-year cashable GIC",
-      "rate": 3.5,
+      "rate": 3.55,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Cashable",
       "institution": "TD",
       "productName": "5-year cashable GIC",
-      "rate": 3.6,
+      "rate": 3.65,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Cashable",
       "institution": "BMO",
       "productName": "3-year cashable GIC",
-      "rate": 3.5,
+      "rate": 3.55,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Cashable",
       "institution": "RBC",
       "productName": "1-year cashable GIC",
-      "rate": 3.1,
+      "rate": 3.15,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Cashable",
       "institution": "Scotiabank",
       "productName": "1-year cashable GIC",
-      "rate": 3.2,
+      "rate": 3.25,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Cashable",
       "institution": "Tangerine",
       "productName": "1-year cashable GIC",
-      "rate": 3.25,
+      "rate": 3.3,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     },
     {
       "category": "GIC",
       "gicRedeemability": "Cashable",
       "institution": "Meridian",
       "productName": "1-year cashable GIC",
-      "rate": 3.15,
+      "rate": 3.2,
       "note": "Marketplace",
       "status": "Marketplace",
       "source": "Ratehub.ca GIC marketplace comparison table",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-11"
     }
   ],
   "refreshPolicy": {
@@ -1415,11 +1415,11 @@
       "benchmarkTerm": "1 year",
       "url": "https://www.ratehub.ca/best-mortgage-rates/1-year/fixed",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         4.49,
-        4.79,
+        4.84,
         4.99,
         5.29,
         5.33,
@@ -1440,7 +1440,7 @@
         },
         {
           "provider": "Scotiabank",
-          "rate": 4.79
+          "rate": 4.84
         },
         {
           "provider": "Canadian Lender",
@@ -1503,13 +1503,13 @@
       "benchmarkTerm": "2 year",
       "url": "https://www.ratehub.ca/best-mortgage-rates/2-year/fixed",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         4.39,
         4.49,
         4.49,
-        4.59,
+        4.64,
         4.73,
         4.99,
         5.09,
@@ -1537,7 +1537,7 @@
         },
         {
           "provider": "Scotiabank",
-          "rate": 4.59
+          "rate": 4.64
         },
         {
           "provider": "Bank of Montreal",
@@ -1585,7 +1585,7 @@
         }
       ],
       "gicRows": [],
-      "benchmarkRate": 4.54,
+      "benchmarkRate": 4.56,
       "benchmarkMethod": "Median of the leading visible comparison-table rates",
       "note": "Public marketplace page check. These values are comparison signals, not verified lender rates."
     },
@@ -1596,7 +1596,7 @@
       "benchmarkTerm": "3 year",
       "url": "https://www.ratehub.ca/best-mortgage-rates/3-year/fixed",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         4.49,
@@ -1605,7 +1605,7 @@
         4.59,
         4.69,
         4.69,
-        4.79,
+        4.84,
         4.99,
         5.13,
         5.19,
@@ -1642,7 +1642,7 @@
         },
         {
           "provider": "Scotiabank",
-          "rate": 4.79
+          "rate": 4.84
         },
         {
           "provider": "Bank of Montreal",
@@ -1689,7 +1689,7 @@
       "benchmarkTerm": "5 year",
       "url": "https://www.ratehub.ca/best-mortgage-rates/5-year/fixed",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         4.39,
@@ -1702,7 +1702,7 @@
         4.84,
         4.94,
         4.99,
-        4.99,
+        5.04,
         5.19,
         5.99,
         4.84,
@@ -1748,12 +1748,12 @@
           "rate": 4.94
         },
         {
-          "provider": "Scotiabank",
+          "provider": "TD Bank",
           "rate": 4.99
         },
         {
-          "provider": "TD Bank",
-          "rate": 4.99
+          "provider": "Scotiabank",
+          "rate": 5.04
         },
         {
           "provider": "Bank of Montreal",
@@ -1792,7 +1792,7 @@
       "benchmarkTerm": "5 year variable",
       "url": "https://www.ratehub.ca/best-mortgage-rates/5-year/variable",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         3.9,
@@ -1803,7 +1803,7 @@
         4.2,
         4.2,
         4.2,
-        4.2,
+        4.25,
         4.4,
         4.44,
         4.62,
@@ -1848,7 +1848,7 @@
         },
         {
           "provider": "Scotiabank",
-          "rate": 4.2
+          "rate": 4.25
         },
         {
           "provider": "MCAP",
@@ -1893,12 +1893,12 @@
       "product": "GIC",
       "url": "https://www.ratehub.ca/gics",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         4.2,
         4.15,
-        4.35
+        4.4
       ],
       "mortgageRows": [],
       "gicRows": [
@@ -1918,7 +1918,7 @@
           "provider": "Achieva Financial",
           "term": "5 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.35
+          "rate": 4.4
         }
       ],
       "benchmarkRate": null,
@@ -1929,20 +1929,20 @@
       "product": "GIC",
       "url": "https://www.ratehub.ca/gics/best-gic-rates",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         4.25,
-        4,
-        4.2,
-        4.2,
+        4.05,
         4.25,
+        4.25,
+        4.3,
         4.4,
-        4.35,
-        4.35,
+        4.4,
+        4.4,
         4.2,
         4.15,
-        4.35
+        4.4
       ],
       "mortgageRows": [],
       "gicRows": [
@@ -1956,25 +1956,25 @@
           "provider": "Marketplace",
           "term": "1 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4
+          "rate": 4.05
         },
         {
           "provider": "Oaken Financial",
           "term": "2 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.2
+          "rate": 4.25
         },
         {
           "provider": "Marketplace",
           "term": "2 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.2
+          "rate": 4.25
         },
         {
           "provider": "Oaken Financial",
           "term": "3 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.25
+          "rate": 4.3
         },
         {
           "provider": "Marketplace",
@@ -1986,13 +1986,13 @@
           "provider": "Oaken Financial",
           "term": "5 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.35
+          "rate": 4.4
         },
         {
           "provider": "Marketplace",
           "term": "5 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.35
+          "rate": 4.4
         },
         {
           "provider": "Haventree Bank",
@@ -2010,7 +2010,7 @@
           "provider": "Achieva Financial",
           "term": "5 year",
           "gicRedeemability": "Non-redeemable",
-          "rate": 4.35
+          "rate": 4.4
         }
       ],
       "benchmarkRate": null,
@@ -2021,7 +2021,7 @@
       "product": "Savings",
       "url": "https://www.ratehub.ca/savings-accounts",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         3,
@@ -2040,7 +2040,7 @@
       "product": "Mortgage",
       "url": "https://wowa.ca/mortgage-rates",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         0.15,
@@ -2057,6 +2057,7 @@
         3.6,
         3.7,
         3.75,
+        3.95,
         4,
         4.09,
         4.19,
@@ -2080,7 +2081,7 @@
       "product": "GIC",
       "url": "https://www.nerdwallet.com/ca/p/best/banking/best-gic-rates-in-canada",
       "sourceType": "Marketplace",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Checked",
       "ratesFound": [
         2.35,
@@ -2136,7 +2137,7 @@
       "signal": "Canadian bank equity",
       "url": "https://ca.finance.yahoo.com/quote/RY.TO",
       "sourceType": "Market signal",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "note": "Yahoo Finance Canada context page. Use for market direction, not lender product rates."
     },
@@ -2145,7 +2146,7 @@
       "signal": "Canadian bank equity",
       "url": "https://ca.finance.yahoo.com/quote/TD.TO",
       "sourceType": "Market signal",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "note": "Yahoo Finance Canada context page. Use for market direction, not lender product rates."
     },
@@ -2154,7 +2155,7 @@
       "signal": "Canadian bank equity",
       "url": "https://ca.finance.yahoo.com/quote/BMO.TO",
       "sourceType": "Market signal",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "note": "Yahoo Finance Canada context page. Use for market direction, not lender product rates."
     },
@@ -2163,7 +2164,7 @@
       "signal": "Canadian bank equity",
       "url": "https://ca.finance.yahoo.com/quote/BNS.TO",
       "sourceType": "Market signal",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "note": "Yahoo Finance Canada context page. Use for market direction, not lender product rates."
     },
@@ -2172,7 +2173,7 @@
       "signal": "Canadian bank equity",
       "url": "https://ca.finance.yahoo.com/quote/CM.TO",
       "sourceType": "Market signal",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "note": "Yahoo Finance Canada context page. Use for market direction, not lender product rates."
     },
@@ -2181,7 +2182,7 @@
       "signal": "Currency",
       "url": "https://ca.finance.yahoo.com/quote/CADUSD=X",
       "sourceType": "Market signal",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "note": "Yahoo Finance Canada context page. Use for market direction, not lender product rates."
     }
@@ -2201,9 +2202,10 @@
       },
       "url": "https://www.bankofcanada.ca/rates/banking-and-financial-statistics/posted-interest-rates-offered-by-chartered-banks/",
       "product": "Mortgage and GIC",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "ratesFound": [
+        4.7,
         5.49,
         6.05,
         6.19,
@@ -2212,6 +2214,7 @@
         2.75
       ],
       "officialRates": {
+        "prime": 4.7,
         "mortgageOneYear": 5.49,
         "mortgageThreeYear": 6.05,
         "mortgageFiveYear": 6.19,
@@ -2227,7 +2230,7 @@
       "sourceType": "Official lender page",
       "url": "https://www.rbcroyalbank.com/mortgages/mortgage-rates.html",
       "product": "Mortgage",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "ratesFound": [],
       "note": "Official lender page reached for source monitoring. Numeric posted-rate cross-checks come from the Bank of Canada Valet feed to avoid mixing unrelated page percentages into the benchmark."
@@ -2237,7 +2240,7 @@
       "sourceType": "Official lender page",
       "url": "https://www.td.com/ca/en/personal-banking/products/mortgages/mortgage-rates",
       "product": "Mortgage",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "ratesFound": [],
       "note": "Official lender page reached for source monitoring. Numeric posted-rate cross-checks come from the Bank of Canada Valet feed to avoid mixing unrelated page percentages into the benchmark."
@@ -2247,7 +2250,7 @@
       "sourceType": "Official lender page",
       "url": "https://www.bmo.com/en-ca/main/personal/mortgages/mortgage-rates/",
       "product": "Mortgage",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Unavailable",
       "ratesFound": [],
       "note": "Official mortgage source could not be checked: This operation was aborted"
@@ -2257,7 +2260,7 @@
       "sourceType": "Official lender page",
       "url": "https://www.cibc.com/en/interest-rates/mortgage-rates.html",
       "product": "Mortgage",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "ratesFound": [],
       "note": "Official lender page reached for source monitoring. Numeric posted-rate cross-checks come from the Bank of Canada Valet feed to avoid mixing unrelated page percentages into the benchmark."
@@ -2267,7 +2270,7 @@
       "sourceType": "Official lender page",
       "url": "https://www.scotiabank.com/ca/en/personal/rates-prices/mortgages-rates.html",
       "product": "Mortgage",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Reachable",
       "ratesFound": [],
       "note": "Official lender page reached for source monitoring. Numeric posted-rate cross-checks come from the Bank of Canada Valet feed to avoid mixing unrelated page percentages into the benchmark."
@@ -2279,7 +2282,7 @@
     "gicRule": "Flag a public GIC offer when it is at least 10 basis points above the current marketplace benchmark for the same term and redeemability.",
     "benchmarkRule": "Specials are shown as opportunity signals and do not replace the stable benchmark rate unless they become recurring marketplace pricing.",
     "reviewRule": "Verify eligibility, availability, account type, region, rate hold, minimum deposit, and product conditions before treating a special as a firm offer.",
-    "lastChecked": "2026-12-10"
+    "lastChecked": "2026-12-11"
   },
   "specialOffers": [
     {
@@ -2291,7 +2294,7 @@
       "advantageBps": 65,
       "source": "Ratehub 1-year fixed mortgage rates",
       "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/1-year/fixed",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Special opportunity",
       "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
     },
@@ -2304,7 +2307,7 @@
       "advantageBps": 30,
       "source": "Ratehub 5-year fixed mortgage rates",
       "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/5-year/fixed",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Special opportunity",
       "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
     },
@@ -2314,13 +2317,26 @@
       "gicRedeemability": "Non-redeemable",
       "provider": "Haventree Bank",
       "rate": 4.25,
-      "benchmarkRate": 4,
-      "advantageBps": 25,
+      "benchmarkRate": 4.05,
+      "advantageBps": 20,
       "source": "Ratehub best GIC rates",
       "sourceUrl": "https://www.ratehub.ca/gics/best-gic-rates",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Special opportunity",
       "note": "Public marketplace special signal. Verify minimum deposit, registered-account eligibility, deposit-insurance coverage, cashability, and availability before relying on it."
+    },
+    {
+      "product": "Mortgage",
+      "term": "2 year",
+      "provider": "Big 6 Bank",
+      "rate": 4.39,
+      "benchmarkRate": 4.56,
+      "advantageBps": 17,
+      "source": "Ratehub 2-year fixed mortgage rates",
+      "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/2-year/fixed",
+      "lastChecked": "2026-12-11",
+      "status": "Special opportunity",
+      "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
     },
     {
       "product": "Mortgage",
@@ -2331,7 +2347,7 @@
       "advantageBps": 17,
       "source": "Ratehub 5-year variable mortgage rates",
       "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/5-year/variable",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Special opportunity",
       "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
     },
@@ -2341,26 +2357,13 @@
       "gicRedeemability": "Non-redeemable",
       "provider": "Marketplace",
       "rate": 4.4,
-      "benchmarkRate": 4.25,
-      "advantageBps": 15,
+      "benchmarkRate": 4.3,
+      "advantageBps": 10,
       "source": "Ratehub best GIC rates",
       "sourceUrl": "https://www.ratehub.ca/gics/best-gic-rates",
-      "lastChecked": "2026-12-10",
+      "lastChecked": "2026-12-11",
       "status": "Special opportunity",
       "note": "Public marketplace special signal. Verify minimum deposit, registered-account eligibility, deposit-insurance coverage, cashability, and availability before relying on it."
-    },
-    {
-      "product": "Mortgage",
-      "term": "2 year",
-      "provider": "Big 6 Bank",
-      "rate": 4.39,
-      "benchmarkRate": 4.54,
-      "advantageBps": 15,
-      "source": "Ratehub 2-year fixed mortgage rates",
-      "sourceUrl": "https://www.ratehub.ca/best-mortgage-rates/2-year/fixed",
-      "lastChecked": "2026-12-10",
-      "status": "Special opportunity",
-      "note": "Public marketplace special signal. Verify lender eligibility, conditions, availability, and whether the rate applies to the user's mortgage type before relying on it."
     }
   ]
 }
