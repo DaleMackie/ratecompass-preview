@@ -1428,8 +1428,8 @@
         5.74,
         6.09,
         8.09,
-        5.09,
         5.14,
+        5.24,
         5.49,
         5.99
       ],
@@ -1475,12 +1475,12 @@
           "rate": 8.09
         },
         {
-          "provider": "CIBC",
-          "rate": 5.09
-        },
-        {
           "provider": "RBC Royal Bank",
           "rate": 5.14
+        },
+        {
+          "provider": "CIBC",
+          "rate": 5.24
         },
         {
           "provider": "National Bank of Canada",
@@ -1517,7 +1517,7 @@
         5.29,
         5.74,
         7.54,
-        4.84,
+        4.99,
         5.14,
         5.14,
         5.19
@@ -1569,7 +1569,7 @@
         },
         {
           "provider": "CIBC",
-          "rate": 4.84
+          "rate": 4.99
         },
         {
           "provider": "RBC Royal Bank",
@@ -1613,7 +1613,7 @@
         4.94,
         5.09,
         5.09,
-        5.09
+        5.24
       ],
       "mortgageRows": [
         {
@@ -1669,12 +1669,12 @@
           "rate": 5.09
         },
         {
-          "provider": "CIBC",
+          "provider": "National Bank of Canada",
           "rate": 5.09
         },
         {
-          "provider": "National Bank of Canada",
-          "rate": 5.09
+          "provider": "CIBC",
+          "rate": 5.24
         }
       ],
       "gicRows": [],
