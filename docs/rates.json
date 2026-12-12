@@ -1610,9 +1610,9 @@
         5.13,
         5.19,
         6.79,
-        4.94,
         5.09,
         5.09,
+        5.19,
         5.24
       ],
       "mortgageRows": [
@@ -1661,16 +1661,16 @@
           "rate": 6.79
         },
         {
-          "provider": "Tangerine",
-          "rate": 4.94
-        },
-        {
           "provider": "RBC Royal Bank",
           "rate": 5.09
         },
         {
           "provider": "National Bank of Canada",
           "rate": 5.09
+        },
+        {
+          "provider": "Tangerine",
+          "rate": 5.19
         },
         {
           "provider": "CIBC",
@@ -1708,7 +1708,7 @@
         4.84,
         4.94,
         4.99,
-        5.19
+        5.44
       ],
       "mortgageRows": [
         {
@@ -1777,7 +1777,7 @@
         },
         {
           "provider": "Tangerine",
-          "rate": 5.19
+          "rate": 5.44
         }
       ],
       "gicRows": [],
