@@ -1603,7 +1603,7 @@
         4.49,
         4.54,
         4.59,
-        4.69,
+        4.59,
         4.69,
         4.84,
         4.99,
@@ -1633,11 +1633,11 @@
           "rate": 4.59
         },
         {
-          "provider": "MCAP",
-          "rate": 4.69
+          "provider": "Canwise",
+          "rate": 4.59
         },
         {
-          "provider": "Canwise",
+          "provider": "MCAP",
           "rate": 4.69
         },
         {
@@ -1693,10 +1693,10 @@
       "status": "Checked",
       "ratesFound": [
         4.39,
+        4.54,
         4.69,
         4.69,
         4.69,
-        4.74,
         4.74,
         4.74,
         4.84,
@@ -1716,6 +1716,10 @@
           "rate": 4.39
         },
         {
+          "provider": "Canwise",
+          "rate": 4.54
+        },
+        {
           "provider": "Meridian Credit Union",
           "rate": 4.69
         },
@@ -1733,10 +1737,6 @@
         },
         {
           "provider": "CMLS Financial",
-          "rate": 4.74
-        },
-        {
-          "provider": "Canwise",
           "rate": 4.74
         },
         {
