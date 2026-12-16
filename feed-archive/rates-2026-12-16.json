@@ -809,9 +809,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "RBC",
-      "productName": "Prime -0.63%",
+      "productName": "Prime -0.38%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.63,
+      "spreadOverPrime": -0.38,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -820,9 +820,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "TD",
-      "productName": "Prime -0.58%",
+      "productName": "Prime -0.33%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.58,
+      "spreadOverPrime": -0.33,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -831,9 +831,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "BMO",
-      "productName": "Prime -0.68%",
+      "productName": "Prime -0.43%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.68,
+      "spreadOverPrime": -0.43,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -842,9 +842,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "CIBC",
-      "productName": "Prime -0.64%",
+      "productName": "Prime -0.39%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.64,
+      "spreadOverPrime": -0.39,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -853,9 +853,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Scotiabank",
-      "productName": "Prime -0.60%",
+      "productName": "Prime -0.35%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.6,
+      "spreadOverPrime": -0.35,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -864,9 +864,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "National Bank",
-      "productName": "Prime -0.65%",
+      "productName": "Prime -0.40%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.65,
+      "spreadOverPrime": -0.4,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -875,9 +875,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Desjardins",
-      "productName": "Prime -0.66%",
+      "productName": "Prime -0.41%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.66,
+      "spreadOverPrime": -0.41,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -886,9 +886,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "First National",
-      "productName": "Prime -0.69%",
+      "productName": "Prime -0.44%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.69,
+      "spreadOverPrime": -0.44,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -897,9 +897,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "MCAP",
-      "productName": "Prime -0.71%",
+      "productName": "Prime -0.46%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.71,
+      "spreadOverPrime": -0.46,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -908,9 +908,9 @@
       "category": "Mortgage",
       "mortgageTerm": "fiveYearVariable",
       "institution": "Tangerine",
-      "productName": "Prime -0.67%",
+      "productName": "Prime -0.42%",
       "note": "Marketplace",
-      "spreadOverPrime": -0.67,
+      "spreadOverPrime": -0.42,
       "status": "Marketplace",
       "source": "Ratehub.ca marketplace comparison table",
       "lastChecked": "2026-12-16"
@@ -1701,7 +1701,7 @@
         4.74,
         4.84,
         4.94,
-        4.99,
+        4.94,
         5.04,
         5.19,
         5.99,
@@ -1749,7 +1749,7 @@
         },
         {
           "provider": "TD Bank",
-          "rate": 4.99
+          "rate": 4.94
         },
         {
           "provider": "Scotiabank",
@@ -1805,7 +1805,7 @@
         4.2,
         4.25,
         4.4,
-        4.44,
+        4.5,
         4.62,
         4.95,
         4.35,
@@ -1856,7 +1856,7 @@
         },
         {
           "provider": "TD Bank",
-          "rate": 4.44
+          "rate": 4.5
         },
         {
           "provider": "Bank of Montreal",
@@ -2211,7 +2211,6 @@
       "lastChecked": "2026-12-16",
       "status": "Reachable",
       "ratesFound": [
-        4.7,
         5.49,
         6.05,
         6.19,
@@ -2220,7 +2219,6 @@
         2.75
       ],
       "officialRates": {
-        "prime": 4.7,
         "mortgageOneYear": 5.49,
         "mortgageThreeYear": 6.05,
         "mortgageFiveYear": 6.19,
@@ -2228,7 +2226,7 @@
         "gicThreeYear": 3.2,
         "gicFiveYear": 2.75
       },
-      "officialDate": "2026-12-09",
+      "officialDate": "2026-12-16",
       "note": "Official Bank of Canada Valet data used as a major-bank posted-rate and deposit-rate cross-check. Posted bank rates can be higher for mortgages and lower for GICs than consumer comparison or negotiated rates."
     },
     {
